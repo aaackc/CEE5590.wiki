@@ -35,13 +35,12 @@ The goal of ICP1 was to download github and webstorm and then walk through all t
 
 ## Workflow:
 
-First we connected both the lcd and heartbeat monitor through trial and error. After getting the correct connections. Wi-Fi connection was made through a hotspot, after which we used the thingspeak API to transmit data into a channel. Last we integrated ICP1 to light an LED to correspond with certain bpm values.
 
 
 ## Evaluation & Discussion:
 
-There were some confusions on how the lcd was supposed to be wired, and there were major difficulties in both wiring and connecting to the esp Wi-Fi module. After some assistance with the wiring we spent a considerable amount of time troubleshooting the connection error, only to learn that it were three lines of code missing. The applicable uses we saw were transmitting a patients bpm for observation, to see if its stable and erratic.
- 
+
+
 ## Conclusion:
 
 This ICP was to download github and webstorm and then use the tools on github so we could be awear of how to create new repository, create an issu and pull request. Also, how to fetch the documentation and source floders for ICPs from local repository to the remote one. 
