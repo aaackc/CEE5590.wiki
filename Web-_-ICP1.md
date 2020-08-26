@@ -23,9 +23,9 @@ The goal of ICP1 was to download github and webstorm and then walk through all t
 
 •	We downloaded WebStorm and installed on our machine.
 
-*       We wrote about our repository in README.MD file.
+* We wrote about our repository in README.MD file.
 
-*      Wiki page for our first ICP(Web_ICP1). After we created the new repository, we create 1 folder on the local machine for this ICP and then we addes all the screen shots to the documentation folder and the index.html page to the source folder, the we pushed them to the online repository platform. 
+* Wiki page for our first ICP(Web_ICP1). After we created the new repository, we create 1 folder on the local machine for this ICP and then we addes all the screen shots to the documentation folder and the index.html page to the source folder, the we pushed them to the online repository platform. 
 
 * We forked all existing repository on angular by using this link (Ex: https://github.com/angular/angular).
 
