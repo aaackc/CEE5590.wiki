@@ -16,12 +16,12 @@ The goal of ICP1 was to download github and webstorm and then walk through all t
  
 ## Methods / Workflow:
 
-•	Since we have already a GitHubaccount from previous semesters, we Create a new repository in remote GitHub and named by the class code (CEE5590). After that we Cloned it to the local machine and also Create 2 (Source and Documentation) directories in local GitHub.
+* Since we have already a GitHubaccount from previous semesters, we Create a new repository in remote GitHub and named by the class code (CEE5590). After that we Cloned it to the local machine and also Create 2 (Source and Documentation) directories in local GitHub.
 
  
-•	Then we Created an HTML document named "index.html" and place it in the source folder
+* Then we Created an HTML document named "index.html" and place it in the source folder
 
-•	We downloaded WebStorm and installed on our machine.
+* We downloaded WebStorm and installed on our machine.
 
 * We wrote about our repository in README.MD file.
 
