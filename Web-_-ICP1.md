@@ -4,7 +4,7 @@
 
 ## Github link:
 
-•	github.com/aaackc
+•	https://github.com/aaackc/CEE5590
 
 ## Video link:
 
