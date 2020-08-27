@@ -4,11 +4,11 @@
 
 ## Github link:
 
-•	https://github.com/aaackc/CEE5590
+* https://github.com/aaackc/CEE5590
 
 ## Video link:
 
-
+* https://www.youtube.com/watch?v=CM_iJZMu2SM
 
 ## Introduction:
 
