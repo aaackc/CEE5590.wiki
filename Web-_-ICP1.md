@@ -34,7 +34,7 @@ The goal of ICP1 was to download github and webstorm and then walk through all t
 * We Synced both local repositories with the source and documentation folders with the remote repository and now they are available on our github link above. 
 
 ## Workflow:
-
+![](https://github.com/aaackc/CEE5590/blob/master/ICP1/Documentation/Creating%20new%20repositary.PNG)
 
 
 ## Evaluation & Discussion:
