@@ -36,6 +36,23 @@ The goal of ICP1 was to download github and webstorm and then walk through all t
 ## Workflow:
 ![](https://github.com/aaackc/CEE5590/blob/master/ICP1/Documentation/Creating%20new%20repositary.PNG)
 
+![](https://github.com/aaackc/CEE5590/blob/master/ICP1/Documentation/New%20repository%20created.PNG)
+
+![](https://github.com/aaackc/CEE5590/blob/master/ICP1/Documentation/Commit%20in%20repository.PNG)
+
+![](https://github.com/aaackc/CEE5590/blob/master/ICP1/Documentation/branch%20repository.PNG)
+
+![](https://github.com/aaackc/CEE5590/blob/master/ICP1/Documentation/Forking%20any%20existing%20repository%20%20.PNG)
+
+![](https://github.com/aaackc/CEE5590/blob/master/ICP1/Documentation/pull%20request%2001.PNG)
+
+![](https://github.com/aaackc/CEE5590/blob/master/ICP1/Documentation/WebStrom%20IDE.PNG)
+
+![](https://github.com/aaackc/CEE5590/blob/master/ICP1/Documentation/pull%20request%2002.PNG)
+
+![](https://github.com/aaackc/CEE5590/blob/master/ICP1/Documentation/step1%20webstrom.PNG)
+
+![](https://github.com/aaackc/CEE5590/blob/master/ICP1/Documentation/step2%20webstrom.PNG)
 
 ## Evaluation & Discussion:
 
