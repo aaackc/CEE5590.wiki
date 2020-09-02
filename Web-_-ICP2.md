@@ -1,7 +1,6 @@
-# Title:
-## Introduction to HTML and CSS
+# Introduction to HTML and CSS
 
-# Description:
+## Description:
 In todays lesson we learned how to make grids and manipulate them. I also learned how to make a basic website and how to add a grid of pictures, notification picture, and personal image to an already existing website.
 
 ## Objective:
@@ -21,14 +20,14 @@ First we learned how to make a header, body, div, class, ul, li ,etc. Then we le
 
 ![](https://github.com/aaackc/CEE5590/blob/master/2020Fall_%20Web/ICP2/Documentation/Colorgrids.PNG)
 
-# Important code snippets:
+## Important code snippets:
 HTML Task Code:
 
 ![](https://github.com/aaackc/CEE5590/blob/master/2020Fall_%20Web/ICP2/Documentation/HTML%20Based%20Task.PNG)
 
 Google Home Page HTML Code:
 
-https://github.com/aaackc/CEE5590/blob/master/2020Fall_%20Web/ICP2/Documentation/Google%20Homepage%20HTML%20page.PNG
+![](https://github.com/aaackc/CEE5590/blob/master/2020Fall_%20Web/ICP2/Documentation/Google%20Homepage%20HTML%20page.PNG)
 
 Google Home Page CSS Code:
 
@@ -42,10 +41,10 @@ Color Grids CSS Code:
 
 ![](https://github.com/aaackc/CEE5590/blob/master/2020Fall_%20Web/ICP2/Documentation/CSScode%20for%20Colorgrid.PNG)
 
-# Learnings from the lesson
+## Learnings from the lesson
 
-I learned to create simple webpages add images as well as embed videos. It was a quit fun creating home page of google.
+I learned to create simple webpages add images as well as embed videos. It was a quit fun creating home page of google. It showed us how easy we could create any web page full of contents that we would like to add by using HTML and CSS.
 
-# Issues with the lesson
+## Issues with the lesson
 
-I have to use bootstrap to make all functions working for Google Home Page Task. So, it should be greate if you can add bootstrap introduction in it. I learned from an external source.
+I have to use bootstrap to make all functions working for Google Home Page Task. So, it should be greate if you can add bootstrap introduction in it. I learned from an external source. We faced some issues with executing the codes, but it was because of either missing simple line or code was formed in the wrong way.
