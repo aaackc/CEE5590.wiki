@@ -14,11 +14,17 @@ We first went through the slides and learned how to make a header and body. Then
 ## Workflow: 
 First we learned how to make a header, body, div, class, ul, li ,etc. Then we learned how to add pictures and videos with there links. After that we learned how to make a container and grids and how to manipulate them.
 # Screenshots:
+HTML based task output:
+
 ![](https://github.com/aaackc/CEE5590/blob/master/2020Fall_%20Web/ICP2/Documentation/HTML%20based%20task%20output01.PNG)
 
 ![](https://github.com/aaackc/CEE5590/blob/master/2020Fall_%20Web/ICP2/Documentation/HTML%20based%20task%20output02.PNG)
 
+Google homepage output:
+
 ![](https://github.com/aaackc/CEE5590/blob/master/2020Fall_%20Web/ICP2/Documentation/Google%20homepage%20output.PNG)
+
+Color grid output:
 
 ![](https://github.com/aaackc/CEE5590/blob/master/2020Fall_%20Web/ICP2/Documentation/Colorgrids.PNG)
 
