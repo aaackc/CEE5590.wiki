@@ -8,7 +8,7 @@ In todays lesson we learned how to make grids and manipulate them. I also learne
 2) Create a grid with different colors. 
 3) Adding a grid of recently visited website pictures, notification bell, and personal picture to a website.
 
-## Approaches, methods: 
+## Approaches/ methods: 
 We first went through the slides and learned how to make a header and body. Then we added a picture that leads to the link of the picture then we made lists of things. Finally, we added a video at the end of that based HTML page. For the color grid, we first made some rows and columns of squares. Then we gave the squares an id so we can manipulate them. For the google website, we made a container then rows and columns of pictures. we also added the notification bell and a personal picture. After that we used style.css to make changes to the pictures and grids.
 
 ## Workflow: 
