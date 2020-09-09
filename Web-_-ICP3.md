@@ -33,9 +33,11 @@ RPS task Output:
 
 ![](https://github.com/aaackc/CEE5590/blob/master/2020Fall_%20Web/ICP3/Documentation/RPS%20task%203.PNG)
 
-RWD task Output:
+RWD task Output (In full size):
 
 ![](https://github.com/aaackc/CEE5590/blob/master/2020Fall_%20Web/ICP3/Documentation/RWD%20task1.PNG)
+
+RWD (In minimize look):
 
 ![](https://github.com/aaackc/CEE5590/blob/master/2020Fall_%20Web/ICP3/Documentation/RWD%20task1.2.PNG)
 
