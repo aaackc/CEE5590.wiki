@@ -37,9 +37,9 @@ RWD task Output (In full size):
 
 ![](https://github.com/aaackc/CEE5590/blob/master/2020Fall_%20Web/ICP3/Documentation/RWD%20task1.PNG)
 
-RWD (In minimize look):
-
 ![](https://github.com/aaackc/CEE5590/blob/master/2020Fall_%20Web/ICP3/Documentation/RWD%20task1.2.PNG)
+
+RWD (In minimize look):
 
 ![](https://github.com/aaackc/CEE5590/blob/master/2020Fall_%20Web/ICP3/Documentation/RWD%20task2.1.PNG)
 
