@@ -15,12 +15,12 @@ In todays lesson we learned Object Oriented Javacsript and an introduction to Jq
 
 ## Approaches/ methods: 
 
-We first went through the slides and learned how to use external APIs and Object Oriented Javascript. Then we have completed a webpage that could find github user profile. At first stage our aim was to grab the user profile then other information can be retrieved from that profile. Challenging part was to get the user data but github API made it easy for us. then we made a fancy looking page and all the stuff we have provided. The other task in which we have to write javascipt code so that we can hover the image and view results. Firstly I have written a function upDate() which was updating all the details using javascript but for the other images it wasn't working so I have to write three function i.e. two more for other pictures so that they could also upadte. What we have done in the code is we have compared urls of each image and the bases of that we have written some condition statements in javasript.
+We first went through the slides and learned how to use external APIs and Object Oriented Javascript. Then we have completed a webpage that could find github user profile. At first stage our aim was to grab the user profile then other information can be retrieved from that profile. Challenging part was to get the user data but github API made it easy for us. then we made a fancy looking page and all the stuff we have provided. The other task in which we have to write javascipt code so that we can hover the image and view results. Firstly we have written a function upDate() which was updating all the details using javascript but for the other images it wasn't working so I have to write three function i.e. two more for other pictures so that they could also upadte. What we have done in the code is we have compared urls of each image and the bases of that we have written some condition statements in javasript.
 
 
 ## Workflow: 
 
-First we learned how to make a layout using Bootstrap Flexbox columns and rows, then we learned Javasript. The source to learn Bootstrap was quite amazing it helped a lot in completing this whole ICP.
+First we learned how to make Object Oriented Javascript then We have learned jquery and using external APIs and complete the whole ICP.
 
 
 # Screenshots:
@@ -63,9 +63,9 @@ Hover JS code:
 
 ## Learnings from the lesson
 
-We learned to create basic dynamic webpages one class of Bootstrap that is Flexbox. Now we are able to desing Responsive Layouts for websites. 
+We learned how to work with Object Oriented Javascript which is quite amazing and made the job alot easier. We have also learned that how to use external APIs one we have learned in the class and other we have learned here. 
 
 
 ## Issues with the lesson
 
-we have found no issue with this lesson. It was clearly explained.
+In the code which was provided there was only one function for upDate() in the HTML part and from one function using three different logics was not easy that's why I have renamed the function of other two.
