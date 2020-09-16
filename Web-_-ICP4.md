@@ -1,4 +1,4 @@
-# OO Javasript and Jquery
+# Javasript and Jquery
 
 
 ## Description:
