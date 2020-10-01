@@ -32,57 +32,62 @@ we learnedusing APIs with angular and how to register services and inject them i
 
 ##  Screenshots:
 
-Application Main View.
-
-![](https://github.com/aaackc/CEE5590/blob/master/2020Fall_%20Web/ICP5/Documentation/Application%20Main%20View.png)
-
-### Nearest Resturants Output:
+### Nearest Resturants task Output:
 
 Resturents list before getting the location for the nearest ones.
 
 ![](https://github.com/aaackc/CEE5590/blob/master/2020Fall_%20Web/ICP6/Documentation/Resturents%20list%20before%20getting%20the%20location%20for%20the%20nearest%20ones.PNG)
 
-Patient Record with one Patient deleted.
+Resturents list after searching the nearest resturants.
 
-![](https://github.com/aaackc/CEE5590/blob/master/2020Fall_%20Web/ICP5/Documentation/Patient%20Record%20with%20one%20Patient%20deleted.png)
+![](https://github.com/aaackc/CEE5590/blob/master/2020Fall_%20Web/ICP6/Documentation/Resturents%20list%20after%20searching%20the%20nearest%20resturants.PNG)
 
-Patient Record with some Patients added.
+### Recipies list task Output:
 
-![](https://github.com/aaackc/CEE5590/blob/master/2020Fall_%20Web/ICP5/Documentation/Patient%20Record%20with%20some%20Patients%20added.png)
+Recipies list before searching a Recipe.
 
-### Timer task Output:
+![](https://github.com/aaackc/CEE5590/blob/master/2020Fall_%20Web/ICP6/Documentation/Recipies%20list%20before%20searching%20a%20Recipe.PNG)
 
-Timer with no input.
+Recipies list after entring the name of the recipie.
 
-![](https://github.com/aaackc/CEE5590/blob/master/2020Fall_%20Web/ICP5/Documentation/Timer%20with%20no%20input.png)
+![](https://github.com/aaackc/CEE5590/blob/master/2020Fall_%20Web/ICP6/Documentation/Recipies%20list%20after%20entring%20the%20name%20of%20the%20recipie.PNG)
 
-Timer input added.
+### Wikipedia list task Output:
 
-![](https://github.com/aaackc/CEE5590/blob/master/2020Fall_%20Web/ICP5/Documentation/Timer%20input%20added.png)
+WikiPedia list before searching.
 
-Timer working.
+![](https://github.com/aaackc/CEE5590/blob/master/2020Fall_%20Web/ICP6/Documentation/WikiPedia%20list%20before%20searching.PNG)
 
-![](https://github.com/aaackc/CEE5590/blob/master/2020Fall_%20Web/ICP5/Documentation/Timer%20working.png)
+WikiPedia liat after searching.
+
+![](https://github.com/aaackc/CEE5590/blob/master/2020Fall_%20Web/ICP6/Documentation/WikiPedia%20after%20searching.PNG)
 
 
 ## Important code snippets:
 
-To do list HTML code:
+Nearest Resturants list HTML code:
 
-![](https://github.com/aaackc/CEE5590/blob/master/2020Fall_%20Web/ICP5/Documentation/To%20Do%20HTML%20code.PNG)
+![](https://github.com/aaackc/CEE5590/blob/master/2020Fall_%20Web/ICP6/Documentation/Resturants%20list%20HTML%20code.PNG)
 
-To do list components code:
+Nearest Resturants list components ts code:
 
-![](https://github.com/aaackc/CEE5590/blob/master/2020Fall_%20Web/ICP5/Documentation/To%20Do%20components%20code.PNG)
+![](https://github.com/aaackc/CEE5590/blob/master/2020Fall_%20Web/ICP6/Documentation/Resturant%20list%20component%20ts%20code.PNG)
 
-Timer HTML code:
+Recipies list HTML code:
 
-![](https://github.com/aaackc/CEE5590/blob/master/2020Fall_%20Web/ICP5/Documentation/Timer%20HTML%20code.PNG)
+![](https://github.com/aaackc/CEE5590/blob/master/2020Fall_%20Web/ICP6/Documentation/Recipies%20lis%20component%20HTML%20code.PNG)
 
-Timer components code:
+Recipies list components ts code:
 
-![](https://github.com/aaackc/CEE5590/blob/master/2020Fall_%20Web/ICP5/Documentation/Timer%20components%20code.PNG)
+![](https://github.com/aaackc/CEE5590/blob/master/2020Fall_%20Web/ICP6/Documentation/Recipies%20list%20component%20ts%20code.PNG)
 
+Wikipedia list HTML code:
+
+![](https://github.com/aaackc/CEE5590/blob/master/2020Fall_%20Web/ICP6/Documentation/Wiki%20list%20component%20HTML%20code.PNG)
+
+Wikipedia list components ts code:
+
+![](https://github.com/aaackc/CEE5590/blob/master/2020Fall_%20Web/ICP6/Documentation/Wiki%20list%20component%20ts%20code.PNG)
 
 ## Learnings from the lesson
 
