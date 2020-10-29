@@ -24,44 +24,41 @@ We learned nesseccary coding for Layout and Intents after that we started workin
 
 ##  Screenshots:
 
-LoginApp Main View.
+Pizza App Main Activity.
 
-![](https://github.com/aaackc/CEE5590/blob/master/2020Fall_Mobile/ICP8/documentation/LoginApp%20Main%20View.PNG)
+![](https://github.com/aaackc/CEE5590/blob/master/2020Fall_Mobile/ICP9/documentation/Pizza%20App%20Main%20Activity.PNG)
 
-LoginApp Wrong Credentials.
+Pizza App Order (Selection window).
 
-![](https://github.com/aaackc/CEE5590/blob/master/2020Fall_Mobile/ICP8/documentation/LoginApp%20Wrong%20Credentials.PNG)
+![](https://github.com/aaackc/CEE5590/blob/master/2020Fall_Mobile/ICP9/documentation/Pizza%20App%20Order%20Selection.PNG)
 
-LoginApp Home Page.
+Pizza App Order (Summary window).
 
-![](https://github.com/aaackc/CEE5590/blob/master/2020Fall_Mobile/ICP8/documentation/LoginApp%20Home%20Page.PNG)
+![](https://github.com/aaackc/CEE5590/blob/master/2020Fall_Mobile/ICP9/documentation/Pizza%20App%20Order%20Summary%20Activity.PNG)
 
-LoginApp Back to Main View.
+Pizza App Order (Message or Email).
 
-![](https://github.com/aaackc/CEE5590/blob/master/2020Fall_Mobile/ICP8/documentation/LoginApp%20Back%20to%20Main%20View.PNG)
+![](https://github.com/aaackc/CEE5590/blob/master/2020Fall_Mobile/ICP9/documentation/Pizza%20App%20Order%20Message%20or%20Email.PNG)
 
 
 ## Important code snippets:
 
-Login App MainActivity java File.
+Pizza App Main Activity XML code.
 
-![](https://github.com/aaackc/CEE5590/blob/master/2020Fall_Mobile/ICP8/documentation/Login%20App%20MainActivity%20java%20File.PNG)
+![](https://github.com/aaackc/CEE5590/blob/master/2020Fall_Mobile/ICP9/documentation/Pizza%20App%20Main%20Activity%20XML.PNG)
 
-Login App MainActivity xml File.
+Pizza App Main Activity Java code.
 
-![](https://github.com/aaackc/CEE5590/blob/master/2020Fall_Mobile/ICP8/documentation/Login%20App%20MainActivity%20xml%20File.PNG)
+![](https://github.com/aaackc/CEE5590/blob/master/2020Fall_Mobile/ICP9/documentation/Pizza%20App%20Main%20Activity%20Java%20Code.PNG)
 
-LoginApp AndroidManifest File.
+Pizza App Home Activity XML code.
 
-![](https://github.com/aaackc/CEE5590/blob/master/2020Fall_Mobile/ICP8/documentation/LoginApp%20AndroidManifest%20File.PNG)
+![](https://github.com/aaackc/CEE5590/blob/master/2020Fall_Mobile/ICP9/documentation/Pizza%20App%20Home%20Activity%20XML.PNG)
 
-LoginApp Home Page java File.
+Pizza App Home Activity Java code.
 
-![](https://github.com/aaackc/CEE5590/blob/master/2020Fall_Mobile/ICP8/documentation/LoginApp%20Home%20Page%20java%20File.PNG)
+![](https://github.com/aaackc/CEE5590/blob/master/2020Fall_Mobile/ICP9/documentation/Pizza%20App%20Home%20Activity%20Java%20Code.PNG)
 
-LoginApp Home Page xml File.
-
-![](https://github.com/aaackc/CEE5590/blob/master/2020Fall_Mobile/ICP8/documentation/LoginApp%20Home%20Page%20xml%20File.PNG)
 
 ## Learnings from the lesson
 
