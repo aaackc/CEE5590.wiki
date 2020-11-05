@@ -27,40 +27,36 @@ We learned all the material that was provided with this ICP after that we starte
 
 ##  Screenshots:
 
-Pizza App Main Activity.
+Earthquake App main screen.
 
-![](https://github.com/aaackc/CEE5590/blob/master/2020Fall_Mobile/ICP9/documentation/Pizza%20App%20Main%20Activity.PNG)
+![](https://github.com/aaackc/CEE5590/blob/master/2020Fall_Mobile/ICP10/documentation/App%20main%20screen.PNG)
 
-Pizza App Order (Selection window).
+Earthquake locations from USGS dataset.
 
-![](https://github.com/aaackc/CEE5590/blob/master/2020Fall_Mobile/ICP9/documentation/Pizza%20App%20Order%20Selection.PNG)
-
-Pizza App Order (Summary window).
-
-![](https://github.com/aaackc/CEE5590/blob/master/2020Fall_Mobile/ICP9/documentation/Pizza%20App%20Order%20Summary%20Activity.PNG)
-
-Pizza App Order (Message or Email).
-
-![](https://github.com/aaackc/CEE5590/blob/master/2020Fall_Mobile/ICP9/documentation/Pizza%20App%20Order%20Message%20or%20Email.PNG)
+![](https://github.com/aaackc/CEE5590/blob/master/2020Fall_Mobile/ICP10/documentation/Earthquake%20locations%20from%20USGS.PNG)
 
 
 ## Important code snippets:
 
-Pizza App Main Activity XML code.
+Earthquake java code.
 
-![](https://github.com/aaackc/CEE5590/blob/master/2020Fall_Mobile/ICP9/documentation/Pizza%20App%20Main%20Activity%20XML.PNG)
+![](https://github.com/aaackc/CEE5590/blob/master/2020Fall_Mobile/ICP10/documentation/Earthquake%20java%20code.PNG)
 
-Pizza App Main Activity Java code.
+Earthquake adapter java code.
 
-![](https://github.com/aaackc/CEE5590/blob/master/2020Fall_Mobile/ICP9/documentation/Pizza%20App%20Main%20Activity%20Java%20Code.PNG)
+![](https://github.com/aaackc/CEE5590/blob/master/2020Fall_Mobile/ICP10/documentation/Earthquake%20adapter%20java%20code.PNG)
 
-Pizza App Home Activity XML code.
+Earthquake activity java code.
 
-![](https://github.com/aaackc/CEE5590/blob/master/2020Fall_Mobile/ICP9/documentation/Pizza%20App%20Home%20Activity%20XML.PNG)
+![](https://github.com/aaackc/CEE5590/blob/master/2020Fall_Mobile/ICP10/documentation/Earthquake%20activity%20java%20code.PNG)
 
-Pizza App Home Activity Java code.
+Earthquake App queryUtils java code.
 
-![](https://github.com/aaackc/CEE5590/blob/master/2020Fall_Mobile/ICP9/documentation/Pizza%20App%20Home%20Activity%20Java%20Code.PNG)
+![](https://github.com/aaackc/CEE5590/blob/master/2020Fall_Mobile/ICP10/documentation/Earthquake%20App%20queryUtils%20java%20code.PNG)
+
+Android manifest xml code.
+
+![](https://github.com/aaackc/CEE5590/blob/master/2020Fall_Mobile/ICP10/documentation/Android%20manifest%20xml%20code.PNG)
 
 
 ## Learnings from the lesson
