@@ -26,36 +26,47 @@ We learned all the material that was provided wlith this ICP after that we start
 
 ##  Screenshots:
 
-Earthquake App main screen.
+The App main page.
 
-![](https://github.com/aaackc/CEE5590/blob/master/2020Fall_Mobile/ICP10/documentation/App%20main%20screen.PNG)
+![](https://github.com/aaackc/CEE5590/blob/master/2020Fall_Mobile/ICP11/documentation/MainPage.png)
 
-Earthquake locations from USGS dataset.
+Locating my cjurrent location.
 
-![](https://github.com/aaackc/CEE5590/blob/master/2020Fall_Mobile/ICP10/documentation/Earthquake%20locations%20from%20USGS.PNG)
+![](https://github.com/aaackc/CEE5590/blob/master/2020Fall_Mobile/ICP11/documentation/LocateMe.png)
 
+Taking a Photo.
+
+![](https://github.com/aaackc/CEE5590/blob/master/2020Fall_Mobile/ICP11/documentation/TakePhoto.png)
+
+Playing a recorded voice.
+
+![](https://github.com/aaackc/CEE5590/blob/master/2020Fall_Mobile/ICP11/documentation/Audio1.png)
+
+Saving a random text and displaying it.
+
+![](https://github.com/aaackc/CEE5590/blob/master/2020Fall_Mobile/ICP11/documentation/Storage.png)
 
 ## Important code snippets:
 
-Earthquake java code.
+Location activity code.
 
-![](https://github.com/aaackc/CEE5590/blob/master/2020Fall_Mobile/ICP10/documentation/Earthquake%20java%20code.PNG)
+![](https://github.com/aaackc/CEE5590/blob/master/2020Fall_Mobile/ICP11/documentation/LocationActivity.png)
 
-Earthquake adapter java code.
+Camera activity code.
 
-![](https://github.com/aaackc/CEE5590/blob/master/2020Fall_Mobile/ICP10/documentation/Earthquake%20adapter%20java%20code.PNG)
+![](https://github.com/aaackc/CEE5590/blob/master/2020Fall_Mobile/ICP11/documentation/CameraActivity.png)
 
-Earthquake activity java code.
+Audio recording activity code.
 
-![](https://github.com/aaackc/CEE5590/blob/master/2020Fall_Mobile/ICP10/documentation/Earthquake%20activity%20java%20code.PNG)
+![](https://github.com/aaackc/CEE5590/blob/master/2020Fall_Mobile/ICP11/documentation/AudioRecordingActivity.png)
 
-Earthquake App queryUtils java code.
+Storage activity code.
 
-![](https://github.com/aaackc/CEE5590/blob/master/2020Fall_Mobile/ICP10/documentation/Earthquake%20App%20queryUtils%20java%20code.PNG)
+![](https://github.com/aaackc/CEE5590/blob/master/2020Fall_Mobile/ICP11/documentation/StorageActivity.png)
 
 Android manifest xml code.
 
-![](https://github.com/aaackc/CEE5590/blob/master/2020Fall_Mobile/ICP10/documentation/Android%20manifest%20xml%20code.PNG)
+https://github.com/aaackc/CEE5590/blob/master/2020Fall_Mobile/ICP11/documentation/AndroidManfiest.png
 
 
 ## Learnings from the lesson
