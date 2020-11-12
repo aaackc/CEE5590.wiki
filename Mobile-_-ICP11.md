@@ -21,7 +21,7 @@ We have started with the provided code from ICP source code file. Then we follow
 
 ## Workflow: 
 
-We learned all the material that was provided wlith this ICP after that we started working with app. we follow the provided tasks list and completed all of them thus the final output was this app.
+We studied all the materials that was provided wlith this ICP. Then, we started working on creating app by following the tasks list in the ICP plane and completed all of them, thus we came up with the final look of the app as it's showing on the screenshots down below.
 
 
 ##  Screenshots:
