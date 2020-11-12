@@ -3,7 +3,7 @@
 
 ## Description:
 
-In todays lesson we learned about working with Hardware of Android Device. We get access to the different Hardware from our application and tested those Hardware components. We have worked with external APIs call as well such as Google Map API which is a Location Service provided by Google. We learned how to access Camera and Capture Images from it. Managing Storage of the Device and Audio Control.
+In todays lesson, we learned about working with hardware components of Android system. We got access to different Hardwares from our application and tested them. We have worked with external APIs call as well, such as Google Map API which is a Location Service provided by Google. We learned how to access Camera and Capture Images from it. Managing Storage of the Device and Audio recording /playing Control.
 
 
 
@@ -16,7 +16,7 @@ In todays lesson we learned about working with Hardware of Android Device. We ge
 
 ## Approaches/ methods: 
 
-We have started with the provided code for ICP. Then we followed the instructions which were provided with Tasks List. Firstly we code to get the current Location of the user for which we have used Google Maps API to find the location. After this we have coded for Camera for which we have used Camera Classes and created Views and also Captured the Image using that View. Then we have coded for Audio Recorder and Storage Text. After all these codes we have added the Permissions of these actual Physical Hardware in AndroidManifest.xml
+We have started with the provided code from ICP source code file. Then we followed the instructions which were giving in the lesson plane. Firstly, we coded to get the current Location of the user for which we have used Google Maps API to find the location. After that, we have coded for Camera for which we have used camera classes and created views and also Captured the Image using that View. Then we have coded for Audio Recording and Text storage. After finishing all these codes, we have added the Permissions of these actual Physical Hardware in AndroidManifest.xml
 
 
 ## Workflow: 
@@ -71,7 +71,7 @@ Android manifest xml code.
 
 ## Learnings from the lesson
 
-We learned about the Android Hardware how we can control them? Also, we have learned how we can add permissions so that these hardwares may work appropriately. 
+We learned about the Android hardware components and how we can control them. Also, we have learned how we can add permissions so that these hardwares may work appropriately and making sure that the permission have been taking from the end user.
 
 ## Issues with the lesson
 
