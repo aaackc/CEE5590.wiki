@@ -66,7 +66,7 @@ Storage activity code.
 
 Android manifest xml code.
 
-https://github.com/aaackc/CEE5590/blob/master/2020Fall_Mobile/ICP11/documentation/AndroidManfiest.png
+![](https://github.com/aaackc/CEE5590/blob/master/2020Fall_Mobile/ICP11/documentation/AndroidManfiest.png)
 
 
 ## Learnings from the lesson
