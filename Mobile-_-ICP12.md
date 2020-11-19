@@ -3,7 +3,7 @@
 
 ## Description:
 
-In todays lesson we learned about working with SQLite which is a no server CRUD type database. Also, we learned NoSQL JSON based database that exists on cloud also accessible to us offline that is Firebase. We learned how they works and created apps for both to test the operations of database. Understood the given codes and modify them to our app version. We got to know the difference between both their advantages and disadvantages.
+In todays lesson we learned about working with SQLite which is a no server CRUD type database. Also, we learned NoSQL JSON based database that exists on cloud also accessible to us offline that is Firebase. We learned how they works and created apps for both to test the operations of database. We understand the given codes and modified them to our app version. We got to know the different between both their advantages and disadvantages.
 
 
 
@@ -13,6 +13,7 @@ SQLite
 1. Understand the control flows from source code to UI
 2. Deleting Employee or Employer Details
 3. Update Employee Details
+
 Firbase
 4. Understand the control flows from source code to UI
 5. Log out
@@ -30,47 +31,61 @@ We learned all the material that was provided with this ICP after that we starte
 
 ##  Screenshots:
 
-The App main page.
+### SQLite
 
-![](https://github.com/aaackc/CEE5590/blob/master/2020Fall_Mobile/ICP11/documentation/MainPage.png)
+Employer Activity 01.
 
-Locating my cjurrent location.
+![](https://github.com/aaackc/CEE5590/blob/master/2020Fall_Mobile/ICP%2012/Documentation/Employer%20Activity%2001.PNG)
 
-![](https://github.com/aaackc/CEE5590/blob/master/2020Fall_Mobile/ICP11/documentation/LocateMe.png)
+Employer Activity 02.
 
-Taking a Photo.
+![](https://github.com/aaackc/CEE5590/blob/master/2020Fall_Mobile/ICP%2012/Documentation/Employer%20Activity%2002.PNG)
 
-![](https://github.com/aaackc/CEE5590/blob/master/2020Fall_Mobile/ICP11/documentation/TakePhoto.png)
+Employee information details 01.
 
-Playing a recorded voice.
+![](https://github.com/aaackc/CEE5590/blob/master/2020Fall_Mobile/ICP%2012/Documentation/Employee%20information%20details%2001.PNG)
 
-![](https://github.com/aaackc/CEE5590/blob/master/2020Fall_Mobile/ICP11/documentation/Audio1.png)
+Employee information details activity 02.
 
-Saving a random text and displaying it.
+![](https://github.com/aaackc/CEE5590/blob/master/2020Fall_Mobile/ICP%2012/Documentation/Employee%20information%20details%20activity%2002.PNG)
 
-![](https://github.com/aaackc/CEE5590/blob/master/2020Fall_Mobile/ICP11/documentation/Storage.png)
+
+### Firebase
+
+Firebase home page.
+
+![](https://github.com/aaackc/CEE5590/blob/master/2020Fall_Mobile/ICP%2012/Documentation/login%20activit.PNG)
+
+Sign up activity firebase.
+
+![](https://github.com/aaackc/CEE5590/blob/master/2020Fall_Mobile/ICP%2012/Documentation/Sign%20up%20activity%20firebase.PNG)
+
+login activity firebase app.
+
+![](https://github.com/aaackc/CEE5590/blob/master/2020Fall_Mobile/ICP%2012/Documentation/login%20activity%20firebase%20app.PNG)
+
+Adding name and phone number after signin in firebase app.
+
+![](https://github.com/aaackc/CEE5590/blob/master/2020Fall_Mobile/ICP%2012/Documentation/Adding%20name%20and%20phone%20number%20after%20signin%20in%20firebase%20app.PNG)
+
+loging out the firebase app.
+
+![](https://github.com/aaackc/CEE5590/blob/master/2020Fall_Mobile/ICP%2012/Documentation/loging%20out%20the%20firebase%20app.PNG)
+
 
 ## Important code snippets:
 
-Location activity code.
+Employer activity java code.
 
-![](https://github.com/aaackc/CEE5590/blob/master/2020Fall_Mobile/ICP11/documentation/LocationActivity.png)
+![](https://github.com/aaackc/CEE5590/blob/master/2020Fall_Mobile/ICP%2012/Documentation/Employer%20activity%20java%20code.PNG)
 
-Camera activity code.
+Employee activity java code.
 
-![](https://github.com/aaackc/CEE5590/blob/master/2020Fall_Mobile/ICP11/documentation/CameraActivity.png)
+![](https://github.com/aaackc/CEE5590/blob/master/2020Fall_Mobile/ICP%2012/Documentation/Employee%20activity%20java%20code.PNG)
 
-Audio recording activity code.
+Firebase activity java code.
 
-![](https://github.com/aaackc/CEE5590/blob/master/2020Fall_Mobile/ICP11/documentation/AudioRecordingActivity.png)
-
-Storage activity code.
-
-![](https://github.com/aaackc/CEE5590/blob/master/2020Fall_Mobile/ICP11/documentation/StorageActivity.png)
-
-Android manifest xml code.
-
-![](https://github.com/aaackc/CEE5590/blob/master/2020Fall_Mobile/ICP11/documentation/AndroidManfiest.png)
+![](https://github.com/aaackc/CEE5590/blob/master/2020Fall_Mobile/ICP%2012/Documentation/login%20activity%20java%20code.PNG)
 
 
 ## Learnings from the lesson
