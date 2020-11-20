@@ -94,4 +94,4 @@ We learned about the databases and what are NoSQL and CRUD type databases. Also,
 
 ## Issues with the lesson
 
-There wasn't such issue with the lesson. But becomes difficult to understand the pre written codes sometime. As they are getting longer. We can't used Camera on Emulator.
+There wasn't such issue with the lesson, but becomes difficult to understand is the pre written codes sometimes as they are getting longer. We can't used Camera on Emulator.
