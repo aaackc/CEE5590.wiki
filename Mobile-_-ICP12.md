@@ -90,7 +90,7 @@ Firebase activity java code.
 
 ## Learnings from the lesson
 
-We learnt about the databases. What are NoSQL and CRUD type databases. How databases operations works and how we can implement them in our Android apps. Difference between both SQLite and Firebase and also what are the drawbacks of using both one over another.
+We learned about the databases and what are NoSQL and CRUD type databases. Also, how databases operations works and how we can implement them in our Android apps. Difference between both SQLite and Firebase and also what are the drawbacks of using both one over another.
 
 ## Issues with the lesson
 
