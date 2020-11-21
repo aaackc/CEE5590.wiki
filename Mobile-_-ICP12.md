@@ -22,6 +22,7 @@ Firbase
 ## Approaches/ methods: 
 
 We have started with the provided code for ICP. Then we followed the instructions which were provided with Tasks List. Firstly we code for the SQLite part in which we have implemented the Delete Button in both Employer and Employee Activity then we add an Update button and write the functions named as deleteDB() and updateDB(). If we wants to delete any of the Employee or Employer information we can now simply delete it. If we want to update the information of any of Employee then we can update it as well.
+After that, we used the provided source code for Firebase Application and createed a logout method in HomeActivity.java which returns back to the LoginActivity if triggered. Also, we have added delete feature in our app.  Then we came up with our Firebase Application that you will see on the screenshots down bellow.
 
 
 ## Workflow: 
