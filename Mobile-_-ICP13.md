@@ -1,4 +1,4 @@
-# SQLite and Firebase Database with Android
+# Speech to text and text to speech
 
 
 ## Description:
@@ -25,58 +25,33 @@ We learned all the material that was provided with this ICP after that we starte
 
 ##  Screenshots:
 
-Employer Activity 01.
+App main window.
 
-![](https://github.com/aaackc/CEE5590/blob/master/2020Fall_Mobile/ICP%2012/Documentation/Employer%20Activity%2001.PNG)
+![](https://github.com/aaackc/CEE5590/blob/master/2020Fall_Mobile/ICP%2013/Documentation/my%20name%20is%20typed%20to%20be%20texted.jpeg)
 
-Employer Activity 02.
+Saying hello.
 
-![](https://github.com/aaackc/CEE5590/blob/master/2020Fall_Mobile/ICP%2012/Documentation/Employer%20Activity%2002.PNG)
+![](https://github.com/aaackc/CEE5590/blob/master/2020Fall_Mobile/ICP%2013/Documentation/saying%20hello.jpeg)
 
-Employee information details 01.
+Responding by hello when the assistance said hello.
 
-![](https://github.com/aaackc/CEE5590/blob/master/2020Fall_Mobile/ICP%2012/Documentation/Employee%20information%20details%2001.PNG)
+![](https://github.com/aaackc/CEE5590/blob/master/2020Fall_Mobile/ICP%2013/Documentation/saying%20hello.jpeg)
 
-Employee information details activity 02.
+Responding by good how are you.
 
-![](https://github.com/aaackc/CEE5590/blob/master/2020Fall_Mobile/ICP%2012/Documentation/Employee%20information%20details%20activity%2002.PNG)
+![](https://github.com/aaackc/CEE5590/blob/master/2020Fall_Mobile/ICP%2013/Documentation/responding%20by%20good%20how%20are%20you.jpeg)
 
+Saying my name when the assitance asked.
 
-
-Firebase home page.
-
-![](https://github.com/aaackc/CEE5590/blob/master/2020Fall_Mobile/ICP%2012/Documentation/login%20activit.PNG)
-
-Sign up activity firebase.
-
-![](https://github.com/aaackc/CEE5590/blob/master/2020Fall_Mobile/ICP%2012/Documentation/Sign%20up%20activity%20firebase.PNG)
-
-login activity firebase app.
-
-![](https://github.com/aaackc/CEE5590/blob/master/2020Fall_Mobile/ICP%2012/Documentation/login%20activity%20firebase%20app.PNG)
-
-Adding name and phone number after signin in firebase app.
-
-![](https://github.com/aaackc/CEE5590/blob/master/2020Fall_Mobile/ICP%2012/Documentation/Adding%20name%20and%20phone%20number%20after%20signin%20in%20firebase%20app.PNG)
-
-loging out the firebase app.
-
-![](https://github.com/aaackc/CEE5590/blob/master/2020Fall_Mobile/ICP%2012/Documentation/loging%20out%20the%20firebase%20app.PNG)
+![](https://github.com/aaackc/CEE5590/blob/master/2020Fall_Mobile/ICP%2013/Documentation/saying%20my%20name.jpeg)
 
 
 ## Important code snippets:
 
-Employer activity java code.
+Speech to text app code.
 
-![](https://github.com/aaackc/CEE5590/blob/master/2020Fall_Mobile/ICP%2012/Documentation/Employer%20activity%20java%20code.PNG)
+![](https://github.com/aaackc/CEE5590/blob/master/2020Fall_Mobile/ICP%2013/Documentation/Speech%20to%20text%20app%20code.PNG)
 
-Employee activity java code.
-
-![](https://github.com/aaackc/CEE5590/blob/master/2020Fall_Mobile/ICP%2012/Documentation/Employee%20activity%20java%20code.PNG)
-
-Firebase activity java code.
-
-![](https://github.com/aaackc/CEE5590/blob/master/2020Fall_Mobile/ICP%2012/Documentation/login%20activity%20java%20code.PNG)
 
 
 ## Learnings from the lesson
