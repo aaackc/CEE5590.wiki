@@ -17,7 +17,7 @@ In todays lesson we learned about working with Calendar in Android. We got to kn
 
 ## Approaches/ methods: 
 
-We have started with the provided code for ICP the Notification and InserCalendarEvent App. After that, we followed the instructions which were provided as hint. We used the layouts from there we get the textViews and CalendarView. After adding them properly, we started coding for the logic.
+We have started with the provided code for ICP the Notification and InserCalendarEvent App. After that, we followed the instructions which were provided as hint. We used the layouts from there we got the textViews and CalendarView. After adding them properly, we started coding for the logic.
 
 
 ## Workflow: 
