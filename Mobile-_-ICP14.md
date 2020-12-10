@@ -22,7 +22,7 @@ We have started with the provided code for ICP the Notification and InserCalenda
 
 ## Workflow: 
 
-We learned all the material that was provided with this ICP after that we started working with app. then we created the UI and coded its backend. We connect the CalendarView with Google Calendar so that from here we can schedule an event online directly.
+We learned all the material that was provided with this ICP after that we started working with app. then we created the UI and coded its backend. We connect the CalendarView with Google Calendar so that from here we can schedule an online event directly.
 
 
 ##  Screenshots:
